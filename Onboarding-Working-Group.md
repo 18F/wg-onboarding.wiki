@@ -1,12 +1,24 @@
-**Sharing best practices and new methods and initiatives for Project leadership**
+**Sharing best practices, documentation, and new methods for New Hire Onboarding**
 
-The Project Leadership Collective (PLC) provides 18F staff an opportunity to share lessons learned, successes, new methods, and know how related to leading 18F project teams.
+The Onboarding Working Group provides TTS staff an opportunity to share lessons learned, successes,  and new methods and documentation related to onboarding new employees at TTS.
 
-**[Project Leadership](https://handbook.tts.gsa.gov/leading-projects/)** is the practice of coordinating and representing a project, both to the partner and within 18F.  This collective is to help us learn from one each other about the practices and methods that help ensure project success.  
+**[Onboarding](https://handbook.tts.gsa.gov/getting-started/)** is the process of integrating a new employee into TTS, familiarizing them with our products and services, our mission and goals, and method of working together and with our partners.    
 
-**Goals of the Project Leadership Collective:**
+**Goals of the Onboarding Working Group:**
  
 * **Share** lessons learned between 18F staff on project leadership
+* Opportunity to share best practices between TTS staff on 
+* Space to talk about onboarding across TTS.  
+* What’s working? What are the challenges?  
+* Supervisory onboarding, too.  Identify gaps, creating onboarding products.  
+* Connecting folks that are working on similar onboarding work.
+* Understand what onboarding means, considering it happens in so many different ways.  
+* Building some structure for onboarding, educating those that are new to the role/responsibility.  
+* Building a network, feeling connected.  
+* Refine the “cultural connectedness” piece of onboarding.  
+Beyond the checklist in the first month.  How are we providing that support, especially beyond a month.  6mth, 1 yr, etc.  
+* Align on what a good onboarding experience looks and feels like
+
 * **Identify** and share best practices and new methods
 * **Learn** about organizational initiatives and information that a lead is responsible for: Things like: Project Impact, Project Health, and other forthcoming initiatives
 * **Capture feedback** on organizational initiatives, ensuring they improve over time and have the intended impact for 18F and our partners
