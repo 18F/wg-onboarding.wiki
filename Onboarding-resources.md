@@ -1,13 +1,3 @@
-A Mural "map" that new hires can use to understand goals/expectations at different stages of onboarding: https://app.mural.co/t/gsa6/m/gsa6/1635521163000/f7f123a002c0fd265df0f6c9d1935282fd24b030?sender=u6ec9cfad7ac90d43ecb10987
-
-A "Coffee bingo" doc for new hires to have an easier time of knowing who to reach out to for virtual coffees: https://docs.google.com/document/d/1gmPfTYBx29ySJY2b5MOzX392UREDpSPvyh7k53oSI6I/edit# 
-
-supervisor checklist https://docs.google.com/spreadsheets/d/1w0WSTUT0l7q19mAI6c2QCIpCFs0Cei4eukaiiRBTbRA/edit?usp=sharing
-:ohyeah:
-1
-
-
-
 ## Overview
 * Toolbox will provide links to Project Resource Library to ensure available tools are most relevant.  Tools listed here will be related to Project Leadership, and less on chapter based skills (ie: engineering, product management) or types of project work (discovery, synthesis, E&I, etc).  
 * Form to [add resources to the Project Resources Library](https://airtable.com/shrEP5QMoxFTrCiTJ) -- Please do!
@@ -15,80 +5,24 @@ supervisor checklist https://docs.google.com/spreadsheets/d/1w0WSTUT0l7q19mAI6c2
    * TTS Handbook [Leading Projects at 18F](https://handbook.tts.gsa.gov/leading-projects/)
    * Drive 18F Team Folder > [Project resources](https://drive.google.com/drive/folders/1L9qqS6-b-emvlWJ4JPCG58LW62bbV361)
 
-
 ## Onboarding resources for new employees
+* A Mural "map" that new hires can use to understand goals/expectations at different stages of onboarding: https://app.mural.co/t/gsa6/m/gsa6/1635521163000/f7f123a002c0fd265df0f6c9d1935282fd24b030?sender=u6ec9cfad7ac90d43ecb10987
 
+* A "Coffee bingo" doc for new hires to have an easier time of knowing who to reach out to for virtual coffees: https://docs.google.com/document/d/1gmPfTYBx29ySJY2b5MOzX392UREDpSPvyh7k53oSI6I/edit# 
 
 ## Onboarding resources for supervisors
+* [supervisor checklist](https://docs.google.com/spreadsheets/d/1w0WSTUT0l7q19mAI6c2QCIpCFs0Cei4eukaiiRBTbRA/edit?usp=sharing)
 
+## Onboarding resources by organization 
 
-### Internal team set-up
-* Objective/goal: getting to know each of the 18F team members, setting up healthy working relationships and expectations, building out the tools to manage the regular ceremonies and development of products 
-* [Link to project resource library (PRL)](https://airtable.com/shrRKLdCeK30WHmt8) 
-* Link to project reflections (lessons learned):  
+### 18F
 
-### External kick-off
-* Objective/goal: getting to know the partner, introducing the partner to 18F and the team, introducing the partner to 18F work methods and philosophy, and discussing scope of work.
-* [Link to project resource library (PRL)](https://airtable.com/shrpfi1U6lMuOE6kO)
-* Link to project reflections (lessons learned):  
+* [18F operations and funding](https://docs.google.com/presentation/d/1PeTdtNIJhnNIl00ozmyLRKHKHvd8DZcfo3tXW2YccXY/edit?pli=1#slide=id.g7d6ab9b05f_0_0)
 
-### Recurring rituals (sprint, etc)
-* Objective/goal: the tools necessary or helpful in making the regularly occurring agile ceremonies happen!  
-* Link to project resource library (PRL)
-* Link to project reflections (lessons learned):  
+#### 18F Product
+* [18F Product Buddy Onboarding Advice](https://docs.google.com/document/d/1ozaI2knD5ymIeqGj2I33TmYEwkYJ4zoJP-6OEKMQIM0/edit#heading=h.iml4li9x6f0e)
+* [18F Product Onboarding Checklist](https://docs.google.com/spreadsheets/d/19AVBEcF54kmckx6uY71CFyAB9PisnHlAnEU8UYQfE1s/edit?userstoinvite=emily.theis%40gsa.gov&actionButton=1#gid=1562026728)
+* [18F UX Design Welcome Guide](https://docs.google.com/document/d/1wdvbezS0T71VxGAT4h1o5e_XXSVSXePUSVVPlpcJaoE/edit?usp=sharing)
 
-
-
-### Presentations to Partner
-* Objective/goal: 
-* [18F visual identity guide: how to use 18F google doc templates](https://brand.18f.gov/templates/)
-* [How to design a better deck](https://docs.google.com/presentation/d/1WMbN1feG1bMhaFx5YbXoYUTE7xgZdMewMaQBZeL3YmA/edit)
-* Midpoint Presentation (Discovery)
-* Midpoint Presentation (E&I)
-* Final Presentation (Discovery)
-* Final Presentation (E&I)
-
-### Vendor onboarding & post-award management
-* Objective/goal: 
-* [Project resource library (PRL)](https://airtable.com/shr1VkGCQ2r3G0B6D)
-* [PLC session: Miatta Myers on post-award management](https://drive.google.com/file/d/19WpkmyKONmgW6EYFvMIUJTHHs2AXZ5wS/view?usp=sharing) 
-
-### Closeout
-* Objective/goal: 
-* [Link to project resource library (PRL)](https://airtable.com/shrk41zmbOMtm5lBz)
-* [Project reflections toolkit](https://drive.google.com/drive/folders/152V0H5x43n6cBShUiW2KaSV-Re1jZsjG) (Drive folder w/templates & guide)
-* [How do we stop, pause, re-scope, re-staff, or pivot a project?](https://docs.google.com/document/d/1YVEKBB8R2H_lGZDzWwu25SFN6fMAgrwZ2W997pZm7Z0/edit)
-* [Project closeout checklist](https://docs.google.com/document/d/1AnY9XJWHABoKgJfmuP8IKccbeNt-P8YXi0FbMVZQFjw/edit)
-* Post-mortem
-
-## Project Resources (by topic/purpose) 
-
-### Managing Budget and Scope
-* Objective/goal: keeping track of project’s goal, problem statement, existing budget and time remaining on phase.
-* Link to project resource library (PRL)
-* Link to project reflections (lessons learned):  
-
-### Project Pivots
-* Objective/goal: working with the partner to reassess the projects direction and goals.  This can include the work necessary to help the partner understand 18F practices, and how methods employed are producing results to date.   
-* Link to project resource library (PRL)
-* Link to project reflections (lessons learned):  
-
-### Managing Risk and Conflict
-* Objective/goal: Managing disagreement, misalignment, and other potential or developing issues with partner or project work.  
-* Link to project resource library (PRL)
-* Link to project reflections (lessons learned):  
-
-### Stakeholder Management
-* Objective/goal: Keeping organizational leads (supervisor, chief information officer (CIO), other organizational leads) subject matter experts (SMEs), support leads (engineering, content) aligned and bought in on the strategy for moving forward.
-* Link to project resource library (PRL)
-* Link to project reflections (lessons learned):  
-
-### Team Alignment
-* Objective/goal: Getting the project team on the same page!  These resources can be valuable for the internal 18F team getting to know one another and setting work expectations. These tools can also be helpful in setting up healthy working relationships with our 18F partners and product owners, too.  
-* Link to project resource library (PRL)
-* Link to project reflections (lessons learned):  
-
-### Setting up collaboration tools with partner
-* Objective/goal: list of tools to facilitate collaboration and communication with parnter, to help you "meet them where they're at".  
-* [Link to collaboration tools](https://docs.google.com/spreadsheets/d/1zmrTVcKITufetjFnOkqWVcjlm3uKJqCEDrfo13DN_68/edit#gid=0)
-* Link to project reflections (lessons learned):  
+  
+[Onboarding WG Homepage](https://github.com/18F/wg-onboarding/wiki/Onboarding-Working-Group)
