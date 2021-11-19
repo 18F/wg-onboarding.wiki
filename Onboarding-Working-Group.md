@@ -6,26 +6,17 @@ The Onboarding Working Group provides TTS staff an opportunity to share lessons 
 
 **Goals of the Onboarding Working Group:**
  
-* **Share** lessons learned between 18F staff on project leadership
-* Opportunity to share best practices between TTS staff on 
-* Space to talk about onboarding across TTS.  
-* What’s working? What are the challenges?  
-* Supervisory onboarding, too.  Identify gaps, creating onboarding products.  
-* Connecting folks that are working on similar onboarding work.
-* Understand what onboarding means, considering it happens in so many different ways.  
-* Building some structure for onboarding, educating those that are new to the role/responsibility.  
-* Building a network, feeling connected.  
-* Refine the “cultural connectedness” piece of onboarding.  
-Beyond the checklist in the first month.  How are we providing that support, especially beyond a month.  6mth, 1 yr, etc.  
-* Align on what a good onboarding experience looks and feels like
-
-* **Identify** and share best practices and new methods
-* **Learn** about organizational initiatives and information that a lead is responsible for: Things like: Project Impact, Project Health, and other forthcoming initiatives
-* **Capture feedback** on organizational initiatives, ensuring they improve over time and have the intended impact for 18F and our partners
-* **Improve** your practice as a lead 
-* Identify and ask about concerns, questions and ideas in a **safe space** outside of your project team 
-* **Surface patterns** across project teams and share bottom-up knowledge necessary during handoffs between teams, term-outs, and other changes
-* Support the **continuity of institutional knowledge**
+* **Share** lessons learned and best practices between TTS staff
+* **Space** to talk about onboarding across TTS  
+* **Collaborate** to create onboarding products 
+* **Connect** folks that are working on similar onboarding work
+* **Develop** alignment and understanding about the different ways of onboarding 
+* **Build** structure for onboarding
+* **Educate** those that are new to onboarding new employees
+* **Build** a connected network around the onboarding experience 
+* **Expand** onboarding, providing support to employees beyond the first month 
+* **Refine** the “cultural connectedness” piece of onboarding.    
+* **Identify and align** on what a good onboarding experience looks and feels like
 
 **So that...**
 
@@ -37,6 +28,7 @@ Beyond the checklist in the first month.  How are we providing that support, esp
 * We'll host recurring Lean Coffees on the first friday of every month.  [Details here](https://github.com/18F/Project-Leadership-Collective/wiki/Project-Leadership-Collective-Monthly-Lean-Coffee)! 
 
 **Upcoming Meetings**
+* 
 * [November 2021: Best practices incorporating acquisition in a Path Analysis](https://github.com/18F/Project-Leadership-Collective/wiki/November-2021:-Best-practices-incorporating-acquisition-in-a-Path-Analysis)
 
 **Past Meetings**
@@ -49,12 +41,12 @@ Beyond the checklist in the first month.  How are we providing that support, esp
 * [March 2021: Project Resource Library](https://github.com/18F/Project-Leadership-Collective/wiki/March-2021:-Project-Resource-Library)
 * [February 2021: Project Impact Initiative](https://github.com/18F/Project-Leadership-Community-of-Practice/wiki/February-2021:-Project-Impact-Initiative)  
 
-**Project Leadership Toolbox** 
-* [Toolbox](https://github.com/18F/Project-Leadership-Collective/wiki/Project-lead-toolbox) with links to Project Resource Library to project leaders have tools readily available to manage their projects and lead their teams. 
+**Onboarding Resources** 
+* [Onboarding Resources](https://github.com/18F/wg-onboarding/wiki/Onboarding-resources) with links to tools, documentation, and other resources to facilitate the onboarding of new employees to TTS.   
 
 **Join**
 
-Please join us on the project leadership slack channel at [#c-18F-Project-Leadership](https://app.slack.com/client/T025AQGAN/C01JFUE1Y58).
+Please join us on the Onboarding WG slack channel at [#wg-onboarding](https://app.slack.com/client/T025AQGAN/C02E3TK0U).
 
 
 **What We Do**
@@ -67,11 +59,11 @@ This collective allows 18F staff and leadership ...
 
 **Who We Are**
 
-Collective Co-Manager **Emily Theis** ...
+Working Group co-lead **First Last** ...
 
-Collective Co-Manager **Edwin Torres Hernandez** ...
+Working Group co-lead **First Last** ...
 
-Collective Conduct
+**Working Group Conduct**
 When participating in this Community, please respect your peers, use plain language, be patient, practice constructive criticism, and stay organized. 
 
 
