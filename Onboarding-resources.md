@@ -6,9 +6,7 @@
 
 ## Onboarding resources for new employees
 * [A Mural process map for new hires.](https://app.mural.co/t/gsa6/m/gsa6/1635521163000/f7f123a002c0fd265df0f6c9d1935282fd24b030?sender=u6ec9cfad7ac90d43ecb10987) This map will help new hires understand goals/expectations at different stages of onboarding. 
-
-* A "Coffee bingo" doc for new hires to have an easier time of knowing who to reach out to for virtual coffees: https://docs.google.com/document/d/1gmPfTYBx29ySJY2b5MOzX392UREDpSPvyh7k53oSI6I/edit# 
-
+* [Coffee Bingo!](https://docs.google.com/document/d/1gmPfTYBx29ySJY2b5MOzX392UREDpSPvyh7k53oSI6I/edit#)!  This document can help new hires to have an easier time of knowing who to reach out to for virtual coffees. 
 * [Onboarding Schedule](https://docs.google.com/document/d/1K88-W9fkkg3huh-LmCL5B9bpo1oWax-RdczL5cfJ3Z8/edit)
 * [Onboarding Checklist](https://docs.google.com/spreadsheets/d/1w0WSTUT0l7q19mAI6c2QCIpCFs0Cei4eukaiiRBTbRA/edit#gid=1622946193)
 * [TTS Buddies Overview](https://docs.google.com/document/d/1rO4TRcqYM-j70cHC1y8Vabfwp9TWwp5WFF7BraSUxLk/edit#heading=h.87p1j88vrkez)
