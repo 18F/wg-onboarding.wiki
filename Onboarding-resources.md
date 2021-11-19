@@ -1,9 +1,9 @@
 ## Overview
-* Toolbox will provide links to Project Resource Library to ensure available tools are most relevant.  Tools listed here will be related to Project Leadership, and less on chapter based skills (ie: engineering, product management) or types of project work (discovery, synthesis, E&I, etc).  
+* Onboarding resources will provide links to documents, tools, checklists, and other content that are most relevant to employees and supervisors involved in the onboarding process.  Tools listed here will be related to Project Leadership, and less on chapter based skills (ie: engineering, product management) or types of project work (discovery, synthesis, E&I, etc).  
 * Form to [add resources to the Project Resources Library](https://airtable.com/shrEP5QMoxFTrCiTJ) -- Please do!
-* Other project leadership resources available here: 
-   * TTS Handbook [Leading Projects at 18F](https://handbook.tts.gsa.gov/leading-projects/)
-   * Drive 18F Team Folder > [Project resources](https://drive.google.com/drive/folders/1L9qqS6-b-emvlWJ4JPCG58LW62bbV361)
+* Other onboarding resources available here: 
+   * [TTS Handbook](https://handbook.tts.gsa.gov/getting-started/)
+   * [Onboarding Working Group Google Drive Folder](https://drive.google.com/drive/folders/1xg8vZDd4NAODR8OfoDNEBp2OzGoRlOMe)
 
 ## Onboarding resources for new employees
 * A Mural "map" that new hires can use to understand goals/expectations at different stages of onboarding: https://app.mural.co/t/gsa6/m/gsa6/1635521163000/f7f123a002c0fd265df0f6c9d1935282fd24b030?sender=u6ec9cfad7ac90d43ecb10987
