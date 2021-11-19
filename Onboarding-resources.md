@@ -1,6 +1,5 @@
 ## Overview
-* Onboarding resources will provide links to documents, tools, checklists, and other content that are most relevant to employees and supervisors involved in the onboarding process.  Tools listed here will be related to Project Leadership, and less on chapter based skills (ie: engineering, product management) or types of project work (discovery, synthesis, E&I, etc).  
-* Form to [add resources to the Project Resources Library](https://airtable.com/shrEP5QMoxFTrCiTJ) -- Please do!
+* Onboarding resources will provide links to documents, tools, checklists, and other content that are most relevant to employees and supervisors involved in the onboarding process.  
 * Other onboarding resources available here: 
    * [TTS Handbook](https://handbook.tts.gsa.gov/getting-started/)
    * [Onboarding Working Group Google Drive Folder](https://drive.google.com/drive/folders/1xg8vZDd4NAODR8OfoDNEBp2OzGoRlOMe)
@@ -9,6 +8,15 @@
 * A Mural "map" that new hires can use to understand goals/expectations at different stages of onboarding: https://app.mural.co/t/gsa6/m/gsa6/1635521163000/f7f123a002c0fd265df0f6c9d1935282fd24b030?sender=u6ec9cfad7ac90d43ecb10987
 
 * A "Coffee bingo" doc for new hires to have an easier time of knowing who to reach out to for virtual coffees: https://docs.google.com/document/d/1gmPfTYBx29ySJY2b5MOzX392UREDpSPvyh7k53oSI6I/edit# 
+
+* [Onboarding Schedule](https://docs.google.com/document/d/1K88-W9fkkg3huh-LmCL5B9bpo1oWax-RdczL5cfJ3Z8/edit)
+* [Onboarding Checklist](https://docs.google.com/spreadsheets/d/1w0WSTUT0l7q19mAI6c2QCIpCFs0Cei4eukaiiRBTbRA/edit#gid=1622946193)
+* [TTS Buddies Overview](https://docs.google.com/document/d/1rO4TRcqYM-j70cHC1y8Vabfwp9TWwp5WFF7BraSUxLk/edit#heading=h.87p1j88vrkez)
+* [Intro to HCD and Agile](https://docs.google.com/document/d/1B2epdYJPdVDvxQ3aYh1R7He7UaGrKsul3oJXK0z3Fv0/edit)
+* [Foundations of Agile, Part 1](https://digital.gov/event/2019/11/04/foundations-agile-i/) and [Foundations of Agile, Part 2.](https://digital.gov/event/2019/11/05/foundations-agile-ii/)
+* [TTS collaboration tools](https://docs.google.com/document/d/1wadjRvgcwps7UyQFRiYNqpJTw1zGXagvGJaIRZkTfVQ/edit?pli=1)
+* [Slack at TTS](https://docs.google.com/document/d/1Hm42cg61S7FPhaLrRIJxl-LXQCcwGvJTKX_wG0Jz4aU/edit#heading=h.4l9k8pqdjzh1)
+* [TTS Class: How we collaborate](https://docs.google.com/document/d/1otXY5Hiuq8D_el2ptx0KCf7yeKOqMii42eff8xZOE38/edit?pli=1)
 
 ## Onboarding resources for supervisors
 * [supervisor checklist](https://docs.google.com/spreadsheets/d/1w0WSTUT0l7q19mAI6c2QCIpCFs0Cei4eukaiiRBTbRA/edit?usp=sharing)
