@@ -1,3 +1,13 @@
+A Mural "map" that new hires can use to understand goals/expectations at different stages of onboarding: https://app.mural.co/t/gsa6/m/gsa6/1635521163000/f7f123a002c0fd265df0f6c9d1935282fd24b030?sender=u6ec9cfad7ac90d43ecb10987
+
+A "Coffee bingo" doc for new hires to have an easier time of knowing who to reach out to for virtual coffees: https://docs.google.com/document/d/1gmPfTYBx29ySJY2b5MOzX392UREDpSPvyh7k53oSI6I/edit# 
+
+supervisor checklist https://docs.google.com/spreadsheets/d/1w0WSTUT0l7q19mAI6c2QCIpCFs0Cei4eukaiiRBTbRA/edit?usp=sharing
+:ohyeah:
+1
+
+
+
 ## Overview
 * Toolbox will provide links to Project Resource Library to ensure available tools are most relevant.  Tools listed here will be related to Project Leadership, and less on chapter based skills (ie: engineering, product management) or types of project work (discovery, synthesis, E&I, etc).  
 * Form to [add resources to the Project Resources Library](https://airtable.com/shrEP5QMoxFTrCiTJ) -- Please do!
@@ -6,7 +16,11 @@
    * Drive 18F Team Folder > [Project resources](https://drive.google.com/drive/folders/1L9qqS6-b-emvlWJ4JPCG58LW62bbV361)
 
 
-## Project Resources (by milestone)
+## Onboarding resources for new employees
+
+
+## Onboarding resources for supervisors
+
 
 ### Internal team set-up
 * Objective/goal: getting to know each of the 18F team members, setting up healthy working relationships and expectations, building out the tools to manage the regular ceremonies and development of products 
