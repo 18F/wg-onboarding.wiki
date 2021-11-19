@@ -5,7 +5,7 @@
    * [Onboarding Working Group Google Drive Folder](https://drive.google.com/drive/folders/1xg8vZDd4NAODR8OfoDNEBp2OzGoRlOMe)
 
 ## Onboarding resources for new employees
-* A Mural "map" that new hires can use to understand goals/expectations at different stages of onboarding: https://app.mural.co/t/gsa6/m/gsa6/1635521163000/f7f123a002c0fd265df0f6c9d1935282fd24b030?sender=u6ec9cfad7ac90d43ecb10987
+* [A Mural process map for new hires.](https://app.mural.co/t/gsa6/m/gsa6/1635521163000/f7f123a002c0fd265df0f6c9d1935282fd24b030?sender=u6ec9cfad7ac90d43ecb10987) This map will help new hires understand goals/expectations at different stages of onboarding. 
 
 * A "Coffee bingo" doc for new hires to have an easier time of knowing who to reach out to for virtual coffees: https://docs.google.com/document/d/1gmPfTYBx29ySJY2b5MOzX392UREDpSPvyh7k53oSI6I/edit# 
 
