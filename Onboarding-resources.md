@@ -18,7 +18,7 @@
 * [TTS Class: How we collaborate](https://docs.google.com/document/d/1otXY5Hiuq8D_el2ptx0KCf7yeKOqMii42eff8xZOE38/edit?pli=1)
 
 ## Onboarding resources for supervisors
-* [supervisor checklist](https://docs.google.com/spreadsheets/d/1w0WSTUT0l7q19mAI6c2QCIpCFs0Cei4eukaiiRBTbRA/edit?usp=sharing)
+* [Supervisor Checklist](https://docs.google.com/spreadsheets/d/1w0WSTUT0l7q19mAI6c2QCIpCFs0Cei4eukaiiRBTbRA/edit?usp=sharing)
 
 ## Onboarding resources by organization 
 
@@ -32,4 +32,5 @@
 * [18F UX Design Welcome Guide](https://docs.google.com/document/d/1wdvbezS0T71VxGAT4h1o5e_XXSVSXePUSVVPlpcJaoE/edit?usp=sharing)
 
   
+
 [Onboarding WG Homepage](https://github.com/18F/wg-onboarding/wiki/Onboarding-Working-Group)
